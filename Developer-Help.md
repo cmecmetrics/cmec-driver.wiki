@@ -1,4 +1,3 @@
-# Developer help
 Modules need to be compliant with the cmec mdtf standards.
 
 Along with these standards, there are some requirements that are specific to `cmec-driver`. More information about those requirements is provided below.
