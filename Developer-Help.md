@@ -13,10 +13,16 @@ Observations data directory: $CMEC_OBS_DATA
 CMEC configuration file: $CMEC_CONFIG_DIR/cmec.json  
 Metrics output directory: $CMEC_WK_DIR   
 Module code directory: $CMEC_CODE_DIR  
+Conda source file: $CONDA_SOURCE
+Conda environment directory: $CONDA_ENV_ROOT
 
 The values of the environment variables are printed to the command line whenever the `cmec-driver run` command is executed. Developers can also open cmec_run.sh in the output directory to see these variables.
 
-If the module has other environment requirements (for example, installed python packages), `cmec-driver` does not mandate how to meet these requirements. Users can be asked to install and activate environments ahead of running a metrics package, or a module can set up an environment at runtime.
+If the module has other environment requirements (for example, installed python packages), `cmec-driver` does not mandate how to meet these requirements. Users can be asked to install and activate environments ahead of running a metrics package, or a module can set up an environment at runtime. 
+
+Conda environments can be activated in the module driver script by adding these lines:
+`source $CONDA_SOURCE`
+`conda activate $CONDA_ENV_ROOT/env_name_here`
 
 ### User settings
 Users should not need to edit any files in the module source code to run the module. If there are settings that the user can modify at runtime, these should be read from $CMEC_CONFIG_DIR/cmec.json. In this file, the module settings are contained in a JSON object. The object key is either the “module short name” (e.g. “Drought_Metrics”) or “module short name/configuration name” (e.g. “PMP/mjo” or “PMP/mean_climate”). The Drought Metrics package shows [one way](https://github.com/cmecmetrics/Drought_Metrics/blob/main/drought_metrics.py#L49) of loading the user settings in a Python script.
