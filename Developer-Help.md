@@ -13,15 +13,15 @@ Observations data directory: $CMEC_OBS_DATA
 CMEC configuration file: $CMEC_CONFIG_DIR/cmec.json  
 Metrics output directory: $CMEC_WK_DIR   
 Module code directory: $CMEC_CODE_DIR  
-Conda source file: $CONDA_SOURCE
+Conda source file: $CONDA_SOURCE  
 Conda environment directory: $CONDA_ENV_ROOT
 
 The values of the environment variables are printed to the command line whenever the `cmec-driver run` command is executed. Developers can also open cmec_run.sh in the output directory to see these variables.
 
 If the module has other environment requirements (for example, installed python packages), `cmec-driver` does not mandate how to meet these requirements. Users can be asked to install and activate environments ahead of running a metrics package, or a module can set up an environment at runtime. 
 
-Conda environments can be activated in the module driver script by adding these lines:
-`source $CONDA_SOURCE`
+Conda environments can be activated in the module driver script by using these lines:  
+`source $CONDA_SOURCE`  
 `conda activate $CONDA_ENV_ROOT/env_name_here`
 
 ### User settings
