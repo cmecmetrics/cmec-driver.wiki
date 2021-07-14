@@ -1,6 +1,6 @@
 # Installation
 ## CMEC driver
-Clone the cmec-driver repository to obtain the cmec-driver script. Navigate to https://github.com/cmecmetrics/cmec-driver. Click the green “Code” button and choose your preferred method of cloning the repository.
+The cmec-driver code is obtained by cloning the cmec-driver repository. Navigate to https://github.com/cmecmetrics/cmec-driver. Click the green “Code” button and choose your preferred method of cloning the repository.
 
 For example, to clone via https, navigate to the location on your machine where you want to store the cmec-driver repo and type:
 
@@ -8,19 +8,21 @@ For example, to clone via https, navigate to the location on your machine where 
 
 This will create a local cmec-driver repository with the latest cmec-driver code.
 
-If the cmec-driver repository was copied to the wrong location, the directory can be moved or deleted (use `rm -rf` when deleting on the command line to avoid numerous prompts).
+If the cmec-driver repository was copied to the wrong location, the directory can be moved or deleted (you can use `rm -rf` when deleting on the command line to avoid numerous prompts).
 
 ## Python 3 and Conda
-CMEC driver itself only requires the Python 3+ standard library, but some of the modules require a conda installation (version >= 4.4). Miniconda and Anaconda are two common options for acquiring conda and managing conda environments. CMEC driver can be run in the `base` environment of either of these distributions with Python 3.
+The cmec-driver interface requires the Python 3+ standard library to run. 
+
+However, the modules that can be run via cmec-driver can require a conda installation (version >= 4.4) and other dependencies. Miniconda and Anaconda are two common options for acquiring conda and managing conda environments. CMEC driver can be run in the `base` environment of either of these distributions with Python 3.
 
 # Setup
 
 ## Register conda environment variables
-The cmec-driver `setup` command allows you to store your conda installation details in your CMEC library. These paths are turned into environment variables at runtime that modules can use to activate conda environments. The basic setup command looks like this:
+If you want to run modules that activate conda environments, you will need to do a one-time setup to register your conda installation with cmec-driver. Your installation details are turned into environment variables at runtime that modules can then use. The basic setup command looks like this:
 
 `python cmec-driver.py setup -conda_source <path to conda source file> -env_root <path to conda env directory>`
 
-Both `-conda_source` and `-env_root` need to be set to run metrics that use predefined conda environments. This command will overwrite the `conda_source` and `conda_env_root` parameters in your CMEC library each time it is run.
+Both `-conda_source` and `-env_root` need to be set to work. This command will overwrite the `conda_source` and `conda_env_root` parameters in your CMEC library each time it is run.
 
 The `conda_source` flag takes the executable that is used in a "source" command to activate conda on your system. In a typical Miniconda installation, the path to this file looks like miniconda3/etc/profile.d/conda.sh. It may be different in an institutional conda installation. 
 
