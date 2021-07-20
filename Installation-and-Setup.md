@@ -36,6 +36,9 @@ To **remove** these variables from your CMEC library, use the following command:
 
 `python cmec-driver.py setup -clear_conda`
 
+## Create conda environments
+Many CMEC modules activate a specific conda environment at runtime. Follow the instructions provided with the module to create the required environments.
+
 ## Data Directories
 
 CMEC driver requires, at a minimum, one input and one output directory. Modules that require observational/control data need two input directories. To get started, create a "model", "obs", and "output" directory under cmec-driver.  
