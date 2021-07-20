@@ -48,5 +48,6 @@ CMEC driver requires, at a minimum, one input and one output directory. Modules 
 
 When running cmec-driver, move model/test files into the "model" directory and observational/control data to the "obs" directory. The output directory will be populated with results from cmec-driver. 
 
-Any name can be used for the input and output directories. One alternative is to use "control" and "test" instead of "obs" and "model". CMEC driver only requires that the obs folder follows the `-obs` flag in the cmec-driver command and that the model and output directories are the first two positional arguments.
+Any name can be used for the input and output directories. One alternative is to use "control" and "test" instead of "obs" and "model". CMEC driver only requires that the obs folder follows the `-obs` flag in the cmec-driver command and that the model and output directories are the first two positional arguments:
+`python cmec-driver.py run -obs <obs folder> <model folder> <output folder> Module/Config`  
 
