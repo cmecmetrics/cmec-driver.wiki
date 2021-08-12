@@ -3,3 +3,6 @@ Welcome to the cmec-driver wiki!
 New to cmec-driver? Here are the [Installation and Setup instructions](https://github.com/cmecmetrics/cmec-driver/wiki/Installation-and-Setup).
 
 Creating a module? Consult the [Developer Help page](https://github.com/cmecmetrics/cmec-driver/wiki/Developer-Help).
+
+Documentation for Metrics Packages:  
+[ILAMB](https://github.com/cmecmetrics/cmec-driver/wiki/ILAMB)
