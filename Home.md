@@ -6,3 +6,4 @@ Creating a module? Consult the [Developer Help page](https://github.com/cmecmetr
 
 Documentation for Metrics Packages:  
 [ILAMB](https://github.com/cmecmetrics/cmec-driver/wiki/ILAMB)
+[PCMDI Metrics Package](https://github.com/cmecmetrics/cmec-driver/wiki/PCMDI-Metrics-Package)
