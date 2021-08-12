@@ -11,7 +11,7 @@ A CMEC driver interface is provided in [ILAMB 2.6](https://github.com/rubisco-sf
 9. Make any needed changes to the configuration file.
 10. Run your desired ILAMB configuration. For example, if the observations are in the DATA folder and models are in the my_models folder:
 `python cmec-driver.py run -obs DATA/ my_models/ output/ ILAMB/forcings`
-11. For new runs with different model data or settings, only steps 7-10 need to be repeated.
+11. For new runs with different model data or settings, only steps 6-9 need to be repeated.
 
 Custom Configuration:
 Along with several preset configurations, there is an option to select a subset of confrontations from the [CMIP configuration](https://github.com/rubisco-sfa/ILAMB/blob/master/cmec-driver/cmip.json). This configuration is called "Custom". Which confrontations are run is controlled by the "confrontations" key under "ILAMB/Custom" in the cmec.json settings file. By default, the "Surface Upward SW Radiation" and "Albedo" confrontations are listed, but these can be replaced with any H1 or H2 heading from the [cmip.cfg](https://github.com/rubisco-sfa/ILAMB/blob/master/src/ILAMB/data/cmip.cfg) file.
