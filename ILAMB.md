@@ -2,7 +2,7 @@ A CMEC driver interface is provided in [ILAMB 2.6](https://github.com/rubisco-sf
 
 1. [Install](https://github.com/cmecmetrics/cmec-driver/wiki/Installation-and-Setup) cmec-driver
 2. Clone the [ILAMB code repository](https://github.com/rubisco-sfa/ILAMB)
-3. Create and activate an environment with the ILAMB software ([instructions](https://www.ilamb.org/doc/install.html)).
+3. Create and activate an environment with the ILAMB 2.6 ([instructions](https://www.ilamb.org/doc/install.html)).
 4. Register ILAMB with cmec-driver:
 `python cmec-driver.py register <path to ILAMB repository>`
 6. Obtain the ILAMB [observations database](https://www.ilamb.org/doc/ilamb_fetch.html).
