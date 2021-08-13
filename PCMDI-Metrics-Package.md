@@ -4,8 +4,8 @@ Several metrics from the [PCMDI Metrics Package (PMP)](https://github.com/PCMDI/
 1. [Install](https://github.com/cmecmetrics/cmec-driver/wiki/Installation-and-Setup) cmec-driver
 2. Clone the [PMP code repository](https://github.com/PCMDI/pcmdi_metrics)
 3. Create a conda environment called "_CMEC_pcmdi_metrics" using the latest PMP version. A file is provided in the pcmdi_metrics repo to help:  
-`conda env create -f pcmdi_metrics/cmec/cmec_pcmdi_metrics.yml`.
- follow the [instructions from the PMP documentation](https://pcmdi.github.io/pcmdi_metrics/install.html). 
+`conda env create -f pcmdi_metrics/cmec/cmec_pcmdi_metrics.yml`.  
+If a different method is needed, follow the [instructions from the PMP documentation](https://pcmdi.github.io/pcmdi_metrics/install.html). 
 4. Register PMP with cmec-driver:  
 `python cmec-driver.py register <path to PMP repository>`.   
 After registration, the PMP default settings will be populated in config/cmec.json.
