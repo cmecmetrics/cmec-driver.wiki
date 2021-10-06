@@ -4,13 +4,13 @@ A CMEC driver interface is provided in [ILAMB 2.6](https://github.com/rubisco-sf
 2. Clone the [ILAMB code repository](https://github.com/rubisco-sfa/ILAMB)
 3. Create and activate an environment with the ILAMB 2.6 ([instructions](https://www.ilamb.org/doc/install.html)).
 4. Register ILAMB with cmec-driver:
-`python cmec-driver.py register <path to ILAMB repository>`. After registration, the ILAMB settings will be populated in config/cmec.json.
+`cmec-driver register <path to ILAMB repository>`. After registration, the ILAMB settings will be populated in config/cmec.json.
 5. Obtain the ILAMB [observations database](https://www.ilamb.org/doc/ilamb_fetch.html).
 6. Create a model data input folder, following the ILAMB [model folder structure](https://www.ilamb.org/doc/add_model.html).
 7. Create an output folder if one does not already exist.
-8. Make any needed changes to the configuration file cmec-driver/config/cmec.json.
-9. From the cmec-driver directory, run your desired ILAMB configuration. For example, if the observations are in the DATA folder and models are in the my_models folder:
-`python cmec-driver.py run -obs DATA/ my_models/ output/ ILAMB/forcings`
+8. Make any needed changes to the configuration file ~/.cmec/cmec.json.
+9. Run your desired ILAMB configuration. For example, if the observations are in the DATA folder and models are in the my_models folder:
+`cmec-driver run -obs DATA/ my_models/ output/ ILAMB/forcings`
 10. For new runs with different model data or settings, only steps 6-9 need to be repeated.
 
 Custom Configuration:
