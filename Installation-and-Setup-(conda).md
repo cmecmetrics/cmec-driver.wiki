@@ -19,9 +19,9 @@ The library file and configuration file are created in the user's home directory
 Usage is similar to older versions of cmec-driver.  
  
 cmec-driver register ../Drought_Metrics  
-> Registering /Users/ordonez4/Documents/git/Drought_Metrics  
+> Registering /Users/user/git/Drought_Metrics  
 > Validating settings.json  
-> Writing default settings to /Users/ordonez4/.cmec/cmec.json  
+> Writing default settings to /Users/user/.cmec/cmec.json  
 > Reading CMEC library  
 > Adding new module to library  
 > Writing CMEC library  
