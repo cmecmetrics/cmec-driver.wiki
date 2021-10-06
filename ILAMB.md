@@ -10,7 +10,7 @@ A CMEC driver interface is provided in [ILAMB 2.6](https://github.com/rubisco-sf
 7. Create an output folder if one does not already exist.
 8. Make any needed changes to the configuration file ~/.cmec/cmec.json.
 9. Run your desired ILAMB configuration. For example, if the observations are in the DATA folder and models are in the my_models folder:
-`cmec-driver run -obs DATA/ my_models/ output/ ILAMB/forcings`
+`cmec-driver run --obs DATA/ my_models/ output/ ILAMB/forcings`
 10. For new runs with different model data or settings, only steps 6-9 need to be repeated.
 
 Custom Configuration:
