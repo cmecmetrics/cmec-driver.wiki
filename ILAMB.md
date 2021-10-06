@@ -1,6 +1,6 @@
 A CMEC driver interface is provided in [ILAMB 2.6](https://github.com/rubisco-sfa/ILAMB). To run ILAMB with cmec driver, follow these steps:
 
-1. [Install](https://github.com/cmecmetrics/cmec-driver/wiki/Installation-and-Setup) cmec-driver
+1. [Install](https://github.com/cmecmetrics/cmec-driver/wiki/Installation-and-Setup-(conda)) cmec-driver
 2. Clone the [ILAMB code repository](https://github.com/rubisco-sfa/ILAMB)
 3. Create and activate an environment with the ILAMB 2.6 ([instructions](https://www.ilamb.org/doc/install.html)).
 4. Register ILAMB with cmec-driver:
