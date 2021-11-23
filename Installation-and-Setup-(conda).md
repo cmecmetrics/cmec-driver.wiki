@@ -2,7 +2,7 @@
 ## Installation in a new conda environment:    
 conda config --add channels conda-forge  
 conda config --set channel_priority strict  
-conda create -y -n cmec -c conda-forge/label/cmec_dev python=3.9 cmec_driver  
+conda create -y -n cmec -c conda-forge python=3.9 cmec_driver  
 conda activate cmec  
 cmec-driver --help  
 
