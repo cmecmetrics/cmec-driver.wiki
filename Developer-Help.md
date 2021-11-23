@@ -1,4 +1,4 @@
-Modules need to be compliant with the cmec mdtf standards.
+Modules need to be compliant with the CMEC MDTF standards.
 
 Along with these standards, there are some requirements that are specific to `cmec-driver`. More information about those requirements is provided below.
 
@@ -16,9 +16,9 @@ Module code directory: $CMEC_CODE_DIR
 Conda source file: $CONDA_SOURCE  
 Conda environment directory: $CONDA_ENV_ROOT
 
-The values of the environment variables are printed to the command line whenever the `cmec-driver run` command is executed. Developers can also open cmec_run.sh in the output directory to see these variables.
+The values of the environment variables are printed to the command line by cmec-driver whenever the `cmec-driver run` command is executed. Developers can also open cmec_run.sh in the output directory to see these variables.
 
-If the module has other environment requirements (for example, installed python packages), `cmec-driver` does not mandate how to meet these requirements. Users can be asked to install and activate environments ahead of running a metrics package, or a module can set up an environment at runtime. 
+If the module has other environment requirements (for example, installed python packages), `cmec-driver` does not mandate how to meet these requirements. Users can be asked to install and activate environments ahead of running a metrics package, or a module can activate an environment at runtime (recommended). 
 
 Conda environments can be activated in the module driver script by using these lines:  
 `source $CONDA_SOURCE`  
@@ -27,7 +27,7 @@ Conda environments can be activated in the module driver script by using these l
 ### User settings
 Users should not need to edit any files in the module source code to run the module. If there are settings that the user can modify at runtime, these should be read from $CMEC_CONFIG_DIR/cmec.json. In this file, the module settings are contained in a JSON object. The object key is either the “module short name” (e.g. “Drought_Metrics”) or “module short name/configuration name” (e.g. “PMP/mjo” or “PMP/mean_climate”). The Drought Metrics package shows [one way](https://github.com/cmecmetrics/Drought_Metrics/blob/main/drought_metrics.py#L49) of loading the user settings in a Python script.
 
-CMEC driver checks for a malformed cmec.json file when doing “register” or “unregister”. However, “run” does not do any checks on cmec.json. If the module uses cmec.json it is up to the developer to handle cases where this file contains errors.
+CMEC driver checks for a malformed cmec.json file when doing “register” or “unregister”. However, “run” does not do any checks on cmec.json.
 
 Default values can be provided in the module/configuration settings files under the key “default_parameters” ([example from Drought Metrics package](https://github.com/cmecmetrics/Drought_Metrics/blob/main/settings.json#L35)). These defaults are populated in cmec.json when the module is registered with `cmec-driver`.
 
@@ -40,7 +40,7 @@ The module should communicate at runtime if new jobs are being launched that wil
 An [example of the outputs](https://github.com/cmecmetrics/Drought_Metrics/tree/main/example_output) for the Drought Metrics package shows the output.json and html page.
 
 ### Output.json
-As described in the standards documentation, a descriptive json must be included with the module outputs. How this file is written is up to the developer. 
+As described in the standards documentation, a descriptive json must be included with the module outputs. 
 
 ### Html page
 Developers are invited to include an html page in the module results bundle that helps users navigate the output metrics and figures. This is not required.
