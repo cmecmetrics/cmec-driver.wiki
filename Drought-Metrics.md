@@ -1,3 +1,3 @@
 The Drought Metrics repository can be found at [this link](https://github.com/cmecmetrics/Drought_Metrics).
 
-Full instructions for running the Drought Metrics module in cmec-driver are located in the module [README](https://github.com/cmecmetrics/Drought_Metrics/blob/main/README.md).
+The [CMEC Module Manager](https://github.com/cmecmetrics/cmec-module-man) has a script for installing and registering Drought Metrics. Alternatively, full instructions for running the Drought Metrics module in cmec-driver are located in the module [README](https://github.com/cmecmetrics/Drought_Metrics/blob/main/README.md).
