@@ -1,7 +1,7 @@
 CMEC driver v1.1.1+ can run individual PODs from the MDTF Diagnostics framework. Each POD is treated as a single module, bypassing the MDTF driver.
 
 ## POD Installation
-Follow the [MDTF Quickstart](https://github.com/NOAA-GFDL/MDTF-diagnostics#quickstart-installation-instructions) instructions (Steps 1 and 2) to install the MDTF code. Step 1 is required. 
+The [CMEC Module Manager](https://github.com/cmecmetrics/cmec-module-man) has a script to install and register MDTF Diagnostics. Alternatively, follow the [MDTF Quickstart](https://github.com/NOAA-GFDL/MDTF-diagnostics#quickstart-installation-instructions) instructions (Steps 1 and 2) to install the MDTF code. Step 1 is required. 
 
 ## Inputs
 ### Observations
