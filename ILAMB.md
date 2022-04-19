@@ -1,10 +1,14 @@
-A CMEC driver interface is provided in [ILAMB 2.6](https://github.com/rubisco-sfa/ILAMB). To run ILAMB with cmec driver, follow these steps:
+A CMEC driver interface is provided in [ILAMB 2.6](https://github.com/rubisco-sfa/ILAMB). 
 
+## Installation  
+The [CMEC Module Manager](https://github.com/cmecmetrics/cmec-module-man) has a script to install and register ILAMB (Replacing steps 1-4 here). Alternatively, follow the steps below to install ILAMB with cmec driver:  
 1. [Install](https://github.com/cmecmetrics/cmec-driver/wiki/Installation-and-Setup-(conda)) cmec-driver
 2. Clone the [ILAMB code repository](https://github.com/rubisco-sfa/ILAMB)
 3. Create and activate an environment with the ILAMB 2.6 ([instructions](https://www.ilamb.org/doc/install.html)).
 4. Register ILAMB with cmec-driver:
 `cmec-driver register <path to ILAMB repository>`. After registration, the ILAMB settings will be populated in config/cmec.json.
+
+## Run ILAMB
 5. Obtain the ILAMB [observations database](https://www.ilamb.org/doc/ilamb_fetch.html).
 6. Create a model data input folder, following the ILAMB [model folder structure](https://www.ilamb.org/doc/add_model.html).
 7. Create an output folder if one does not already exist.
