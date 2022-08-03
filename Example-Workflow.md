@@ -42,12 +42,12 @@ Enter the module manager directory to edit the user settings.
 >> cd cmec-module-man
 ```
 
-Use your favorite text editor to open .module_manager_user_settings. For example:
+Copy .module_manager_user_settings-example to .module_manager_user_settings. 
 ```
->> vim .module_manager_user_settings
+cp .module_manager_user_settings-example .module_manager_user_settings
 ```
 
-Edit the following variables in .module_manager_user_settings based on your conda setup and git setup. Be mindful of JSON formatting. 
+Edit the following variables in .module_manager_user_settings based on your conda setup and git setup. This file uses JSON formatting. 
 
 | variable | definition |  
 | -------- | ---------- | 
