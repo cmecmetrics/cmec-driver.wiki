@@ -7,9 +7,16 @@ CMEC uses conda to manage software environments. There is no single standard way
 
 Locate the following two pieces of information about your conda installation.
 
-1. Conda environment directory: The path to the directory where conda environments are saved. In Miniconda3, for example, this is usually ~/miniconda3/envs.  
+1. Conda environment directory: The path to the directory where conda environments are saved. 
+- Run `conda info` command and look at the result for "envs directories".  
+- Try `ls $(conda info --base)/envs` to list this directory.  
+- In Miniconda3, for example, this is usually ~/miniconda3/envs.  
+- Consult documentation for the platform you are working on when using HPC systems.
 
-2. Conda executable path: The path to your conda.sh executable. In Miniconda3, for example, this is usually ~/miniconda3/etc/profile.d/conda.sh.      
+2. Conda executable path: The path to your conda.sh executable.  
+- Try `ls $(conda info --base)/etc/profile.d/conda.sh`. If it lists a valid file, that is probably the one you want.   
+- In Miniconda3, for example, this is usually ~/miniconda3/etc/profile.d/conda.sh.  
+- Consult documentation for the platform you are working on when using HPC systems.  
 
 ### CMEC driver
 [Create a conda environment](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-with-commands) for CMEC ("cmec" is a suggested name for the new environment):
