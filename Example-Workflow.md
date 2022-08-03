@@ -12,7 +12,7 @@ Locate the following two pieces of information about your conda installation.
 2. Conda executable path: The path to your conda.sh executable. In Miniconda3, for example, this is usually ~/miniconda3/etc/profile.d/conda.sh.      
 
 ### CMEC driver
-Create a CMEC conda environment ("cmec" is a suggested name but is not required):
+[Create a conda environment](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-with-commands) for CMEC ("cmec" is a suggested name for the new environment):
 ```
 >> conda create -n cmec -c conda-forge cmec_driver
 ```
