@@ -2,10 +2,10 @@
 
 ## Setup steps
 
-### Conda
+### Collect conda manager information
 CMEC uses conda to manage software environments. There is no single standard way of installing conda, and it may already be installed on your system. If not, please install a conda environment manager (e.g. Anaconda or Miniconda). 
 
-Locate the following two pieces of information about your conda installation.
+Locate the following two pieces of information about your conda installation:
 
 1. Conda environment directory: The path to the directory where conda environments are saved. 
 - Run `conda info` command and look at the result for "envs directories".  
@@ -96,7 +96,7 @@ Run PMP recipe? [Y/n] y
 
 Respond "y" or hit enter to download the PMP tarball.
 ```
-Download PCMDI Metrics Package (PMP) version v2.3.1? [Y/n] y
+Download PCMDI Metrics Package (PMP)? [Y/n] y
 ```
 
 Respond "y" or hit enter to create the conda environment.
