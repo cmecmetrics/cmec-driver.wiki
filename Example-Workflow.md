@@ -3,13 +3,15 @@
 ## Setup steps
 
 ### Collect conda manager information
-CMEC uses conda to manage software environments. There is no single standard way of installing conda, and it may already be installed on your system. If not, please install a conda environment manager (e.g. Anaconda or Miniconda). 
+CMEC uses conda to manage software environments. There are multiple ways to install conda, and it may already be installed on your system. Some computing clusters have a central conda installation - consult the documentation for your platform.  
 
-Locate the following two pieces of information about your conda installation:
+Don't have conda? You can follow this [guide from conda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html#) to install Miniconda or Anaconda. 
+
+Have conda now? Locate the following two pieces of information:
 
 1. Conda environment directory: The path to the directory where conda environments are saved. 
 - Run `conda info` command and look at the result for "envs directories".  
-- Try `ls $(conda info --base)/envs` to list this directory.  
+- Can also try `ls $(conda info --base)/envs` to list this directory.  
 - In Miniconda3, for example, this is usually ~/miniconda3/envs.  
 - Consult documentation for the platform you are working on when using HPC systems.
 
@@ -66,7 +68,7 @@ For example:
 }
 ```
 
-Save .module_manager_user_settings when finished editing.
+Save .module_manager_user_settings when finished editing.  
 
 
 ## Installing the PMP
