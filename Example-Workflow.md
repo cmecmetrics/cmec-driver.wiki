@@ -79,11 +79,6 @@ Activate CMEC conda environment:
 >> conda activate cmec
 ```
 
-Enter the repo:
-```
->> cd cmec-module-manager
-```
-
 Run install command:
 ```
 >> python setup_module.py PMP
