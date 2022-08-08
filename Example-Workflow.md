@@ -23,25 +23,25 @@ Have conda now? Locate the following two pieces of information:
 ### CMEC driver
 [Create a conda environment](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-with-commands) for CMEC ("cmec" is a suggested name for the new environment):
 ```
->> conda create -n cmec -c conda-forge cmec_driver
+conda create -n cmec -c conda-forge cmec_driver
 ```
 
 Activate the environment. Set up CMEC driver user settings using the conda information from the previous section:
 
 ```
->> conda activate cmec
->> cmec-driver setup --conda_source <path to conda executable> --env_root <conda env directory>
+conda activate cmec
+cmec-driver setup --conda_source <path to conda executable> --env_root <conda env directory>
 ```
 
 ### Module Manager
 Clone the module manager in a convenient location:
 ```
->> git clone https://github.com/cmecmetrics/cmec-module-man.git
+git clone https://github.com/cmecmetrics/cmec-module-man.git
 ```
 
 Enter the module manager directory to edit the user settings.
 ```
->> cd cmec-module-man
+cd cmec-module-man
 ```
 
 Copy .module_manager_user_settings-example to .module_manager_user_settings. 
@@ -76,12 +76,12 @@ This step will use the module manager to install the PMP and download sample dat
 
 Activate CMEC conda environment:
 ```
->> conda activate cmec
+conda activate cmec
 ```
 
 Run install command:
 ```
->> python setup_module.py PMP
+python setup_module.py PMP
 ```
 
 Respond to the prompts as the installation runs.  
@@ -108,7 +108,7 @@ Download sample data? [Y/n] y
 
 Verify that the PMP is listed:
 ```
->> cmec-driver list
+cmec-driver list
 ```
 
 You should see something like this (may be different if you have registered additional modules).
@@ -134,18 +134,18 @@ obs4MIPs_PCMDI_monthly
 ### Output directory
 When running cmec-driver, you will need to designate an output directory. Create a CMEC output directory in a convenient location with at least 3 MB of space. Any name can be used for the directory.
 ```
->> mkdir output
+mkdir output
 ```
 
 ### Run Mean Climate
 The general pattern of the cmec-driver command is:
 ```
->> cmec-driver run --obs obs_directory model_directory output_directory module/configuration
+cmec-driver run --obs obs_directory model_directory output_directory module/configuration
 ```
 
 Use the following command to run the PMP mean climate configuration, substituting the paths for your "sample_data" and "output" directories:
 ```
->> cmec-driver run --obs sample_data/PMP/obs4MIPs_PCMDI_clims \  
+cmec-driver run --obs sample_data/PMP/obs4MIPs_PCMDI_clims \  
 sample_data/PMP/ output/ PMP/mean_climate
 ```
 
@@ -183,7 +183,7 @@ To run the PMP using your own model inputs, you will need to alter these setting
 
 Locate the cmec user settings file:
 ```
->> ls ~/.cmec/cmec.json
+ls ~/.cmec/cmec.json
 ```
 
 Use a text editor to make changes to this file. Be mindful of JSON formatting requirements. Save the edits when finished. CMEC driver will read the saved settings when it runs.
