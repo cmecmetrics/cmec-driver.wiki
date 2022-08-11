@@ -161,7 +161,9 @@ Navigate to the "output" directory to find the results.
 
 ### Run all the PMP metrics
 
-Here are all of the demo run commands available (substituting your sample_data and output directory paths as needed).  
+Here are all of the demo run commands available.
+
+** Before you copy and paste - you might need to change the sample_data or output directories if yours have different paths.  
 
 Mean Climate  
 `cmec-driver run --obs sample_data/PMP/obs4MIPs_PCMDI_clims sample_data/PMP/ output/ PMP/mean_climate`  
