@@ -9,6 +9,9 @@ Activate this conda environment using:
 ```
 conda activate cmec
 ```
+#### Notes on conda environment
+Your CMEC conda environment can use any valid conda environment name. "cmec" will be used as the environment name in this tutorial.  
+The Python version installed must be greater than 3.6. 
 
 ### Collect conda manager information
 CMEC uses conda to manage software environments. There are multiple ways to install conda, and it may already be installed on your system. Some computing clusters have a central conda installation - consult the documentation for your platform.  
@@ -44,7 +47,7 @@ Copy .module_manager_user_settings-example to .module_manager_user_settings.
 cp .module_manager_user_settings-example .module_manager_user_settings
 ```
 
-Edit the following variables in .module_manager_user_settings based on your conda setup and git setup. This file uses JSON formatting. 
+Edit the following variables in .module_manager_user_settings based on your conda setup and git setup. This file uses JSON formatting. See the [README](https://github.com/cmecmetrics/cmec-module-man#readme) for more information.
 
 | variable | definition |  
 | -------- | ---------- | 
@@ -66,3 +69,34 @@ For example:
 Save .module_manager_user_settings when finished editing.  
 
 ### Autodataman
+
+Autodataman was installed into the “cmec” conda environment in the “Create Conda Environment” section. Autodataman can be found on GitHub at https://github.com/cmecmetrics/autodataman. 
+
+This tutorial uses just a few of the autodataman features. To learn more about the autodataman capabilities, see the [README](https://github.com/cmecmetrics/autodataman#command-line) on GitHub.    
+
+#### Create new repository
+Choose a location for this directory that has 200MB – 1GB of space available. Activate a CMEC conda environment.  
+
+Use the following commands in your CMEC conda environment to create a new autodataman repo with “initrepo”. Optionally, set it as the default repo with “setrepo”.
+```
+autodataman initrepo cmec_tutorial_repo
+autodataman setrepo cmec_tutorial_repo  # optional
+```
+#### Obtain sample data
+(Optional) Use “setserver” to set the tutorial server as your default data server.  
+```
+autodataman setserver https://cmec.llnl.gov/cmec-data/cmec_tutorial_data
+```
+(Required) The “autodataman get” command is used to download a specified sample dataset from a specified server. The next three commands show how to download any of the three sample datasets available on server https://cmec.llnl.gov/cmec-data/cmec_tutorial_data.  
+
+Using default server and repo:
+```
+autodataman get PMP
+autodataman get ILAMB
+autodataman get MDTF_Diagnostics
+```
+
+Specifying server and repo: 
+```
+autodataman get -s https://cmec.llnl.gov/cmec-data/cmec_tutorial_data -l cmec_tutorial_repo PMP
+```
