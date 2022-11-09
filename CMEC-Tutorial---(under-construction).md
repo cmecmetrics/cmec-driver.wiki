@@ -97,18 +97,23 @@ autodataman setrepo cmec_tutorial_repo  # optional
 ```
 autodataman setserver https://cmec.llnl.gov/cmec-data/cmec_tutorial_data
 ```
-(Required) The “autodataman get” command is used to download a specified sample dataset from a specified server. The next three commands show how to download any of the three sample datasets available on server https://cmec.llnl.gov/cmec-data/cmec_tutorial_data.  
+The “autodataman get” command is used to download a specified sample dataset from a specified server. The next three commands show how to download any of the three sample datasets available on server https://cmec.llnl.gov/cmec-data/cmec_tutorial_data.  
 
-Using default server and repo:
+Using default server and repo, if set:  
 ```
 autodataman get PMP
 autodataman get ILAMB
 autodataman get MDTF_Diagnostics
 ```
 
-Specifying server and repo: 
+Same command, but explicitly providing server (-s) and local repo (-l) for the PMP:   
 ```
 autodataman get -s https://cmec.llnl.gov/cmec-data/cmec_tutorial_data -l cmec_tutorial_repo PMP
+```
+
+Verify the datasets available in the repo using autodataman "list": 
+```
+autodataman list -l cmec_tutorial_data
 ```
 ## Running Modules with CMEC driver
 
