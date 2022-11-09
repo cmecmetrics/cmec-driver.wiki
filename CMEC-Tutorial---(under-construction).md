@@ -1,3 +1,5 @@
+## Setup
+
 ### Create conda environment
 
 Run the following command to create a new CMEC conda environment:
@@ -31,7 +33,11 @@ Have conda now? Locate the following two pieces of information:
 - In Miniconda3, for example, this is usually ~/miniconda3/etc/profile.d/conda.sh.  
 - Consult documentation for the platform you are working on when using HPC systems.  
 
-### Module Manager
+## Module Manager
+The CMEC Module Manager contains pre-written download and installation scripts for several CMEC modules. The source code is available at https://github.com/cmecmetrics/cmec-module-man. It is not currently available through conda-forge.
+
+### Setting up the module manager 
+
 Clone the module manager in a convenient location:
 ```
 git clone https://github.com/cmecmetrics/cmec-module-man.git
@@ -68,7 +74,11 @@ For example:
 
 Save .module_manager_user_settings when finished editing.  
 
-### Autodataman
+### Installing modules with the module manager
+
+...
+
+## Autodataman
 
 Autodataman was installed into the “cmec” conda environment in the “Create Conda Environment” section. Autodataman can be found on GitHub at https://github.com/cmecmetrics/autodataman. 
 
@@ -100,3 +110,5 @@ Specifying server and repo:
 ```
 autodataman get -s https://cmec.llnl.gov/cmec-data/cmec_tutorial_data -l cmec_tutorial_repo PMP
 ```
+## Running Modules with CMEC driver
+
