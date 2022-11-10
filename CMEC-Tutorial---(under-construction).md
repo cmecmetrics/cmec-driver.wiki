@@ -163,6 +163,14 @@ Verify the datasets available in the repo using autodataman "list":
 ```
 autodataman list -l cmec_tutorial_data
 ```
+
+### Alternative
+
+If you are not able to use Autodataman, the sample data sets can be downloaded with "wget" from the links below. Extract the files after download.   
+MDTF Diagnostics: https://cmec.llnl.gov/cmec-data/cmec_tutorial_data/MDTF_Diagnostics/cmec_2022/MDTF_Diagnostics.tar.gz  
+ILAMB: https://cmec.llnl.gov/cmec-data/cmec_tutorial_data/MDTF_Diagnostics/cmec_2022/minimal_ILAMB_data.tgz  
+PMP: https://cmec.llnl.gov/cmec-data/cmec_tutorial_data/MDTF_Diagnostics/cmec_2022/PMP.tar.gz  
+
 ## Running Modules with CMEC driver
 
 ### Basic usage
@@ -187,6 +195,10 @@ PMP/monsoon_sperber
 PMP/variability_modes   
 
 Results will be located in the designated "output" folder.  
+
+### Input data
+
+The sample data documented in the Autodataman section can be used as inputs here.
 
 ### Settings
 
