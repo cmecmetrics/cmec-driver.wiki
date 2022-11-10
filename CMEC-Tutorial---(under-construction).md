@@ -79,13 +79,15 @@ Save .module_manager_user_settings when finished editing.
 #### Before you get started
 Only install the modules you wish to run. Some modules require substantial storage space or long installation times (for example, some users find that installing the MDTF_Diagnostics conda environments can take 10-30 minutes).   
 
-**PMP only**: It is recommended that you respond "n" to the prompt "Download PMP sample data?" during the workshop. If you wish to obtain that dataset at a later time, run the following code in the module manager repository (replace <sample data dir> with your sample data directory): 
+**PMP**: It is recommended that you respond "n" to the prompt "Download PMP sample data?" during the workshop. If you wish to obtain that dataset at a later time, run the following code in the module manager repository (replace <sample data dir> with your sample data directory): 
 ```
 conda activate _CMEC_pcmdi_metrics
 python modules/PMP/download_sample_data.py <sample data dir>
 conda deactivate
 ```
-**ILAMB only:** ILAMB includes a command to download the complete observational dataset. This command is called “ilamb-fetch” and is documented at https://www.ilamb.org/doc/ilamb_fetch.html. Activate the “ilamb” conda environment created by the module manager before running ilamb-fetch on the command line.  
+**ILAMB:** ILAMB includes a command to download the complete observational dataset. This command is called “ilamb-fetch” and is documented at https://www.ilamb.org/doc/ilamb_fetch.html. Activate the “ilamb” conda environment created by the module manager before running ilamb-fetch on the command line.   
+
+**MDTF Diagnostics:** Links to the complete MDTF sample model data sets and observational data sets can be found in the MDTF-Diagnostics [README](https://github.com/NOAA-GFDL/MDTF-diagnostics#readme) on GitHub.  
 
 
 #### Instructions
