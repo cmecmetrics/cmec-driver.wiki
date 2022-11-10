@@ -74,9 +74,47 @@ For example:
 
 Save .module_manager_user_settings when finished editing.  
 
-### Installing modules with the module manager
+### Installing modules with the Module Manager
 
+#### Before you get started
+Only install the modules you wish to run. Some modules require substantial storage space or long installation times (for example, some users find that installing the MDTF_Diagnostics conda environments can take 10-30 minutes).  
+**PMP only**: It is recommended that you respond "n" to the prompt "Download PMP sample data?" during the workshop. If you wish to obtain that dataset at a later time, use the following code (replace <sample data dir> with your sample data directory): 
+```
+conda activate _CMEC_pcmdi_metrics
+python modules/PMP/download_sample_data.py <sample data dir>
+conda deactivate
+```
+
+#### Instructions
+Use the "setup_module.py" script in the Module Manager repository to install modules. This script must be run in your "cmec" conda environment.
+
+Install commands follow the pattern:
+```
+python setup_module.py <module name>
+```
+For example:
+```
+python setup_module.py CMECTEST
+python setup_module.py PMP
+python setup_module.py ILAMB
+python setup_module.py MDTF_Diagnostics
+```
+Running this command starts a dialogue. An example from the CMECTEST module is shown below.
+```
+python setup_module.py CMECTEST
+Run CMECTESt recipe? [Y/n] y
 ...
+Example CMEC Module requires 1 or more conda environments for use.
+Install Example CMEC Module conda environments? [Y/n] y
+...
+Creating test dataset.
+Test dataset created in cmec-module-man/sample_data_tmp/CMECTEST/test_data/.
+
+Removing existing module registration from CMEC library if present
+
+Registering module CMECTEST
+Module CMECTEST successfully registered
+```
 
 ## Autodataman
 
