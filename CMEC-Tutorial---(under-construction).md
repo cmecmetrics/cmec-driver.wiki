@@ -78,7 +78,7 @@ Save .module_manager_user_settings when finished editing.
 
 #### Before you get started
 Only install the modules you wish to run. Some modules require substantial storage space or long installation times (for example, some users find that installing the MDTF_Diagnostics conda environments can take 10-30 minutes).  
-**PMP only**: It is recommended that you respond "n" to the prompt "Download PMP sample data?" during the workshop. If you wish to obtain that dataset at a later time, use the following code (replace <sample data dir> with your sample data directory): 
+**PMP only**: It is recommended that you respond "n" to the prompt "Download PMP sample data?" during the workshop. If you wish to obtain that dataset at a later time, run the following code in the module manager repository (replace <sample data dir> with your sample data directory): 
 ```
 conda activate _CMEC_pcmdi_metrics
 python modules/PMP/download_sample_data.py <sample data dir>
