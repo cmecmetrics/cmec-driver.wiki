@@ -163,3 +163,118 @@ autodataman list -l cmec_tutorial_data
 ```
 ## Running Modules with CMEC driver
 
+### Basic usage
+
+The cmec-driver run command uses the following format:
+```
+cmec-driver run --obs <obs dir> <model dir> <output dir> module/configuration
+```
+For example:
+```
+cmec-driver run --obs obs/ model/ output/ PMP/mjo
+```
+Create an output folder before running cmec-driver.
+
+These are the modules and configurations that can be run with the provided sample data:  
+CMECTEST/C1
+CMECTEST/C2
+ILAMB/Sample  
+MDTF_Diagnostics/EOF_500hPa  
+PMP/mjo  
+PMP/monsoon_sperber  
+PMP/variability_modes   
+
+Results will be located in the designated "output" folder.  
+
+### Settings
+
+User settings in ~/.cmec/cmec.json must be updated for PMP and MDTF_Diagnostics before running those modules with the tutorial sample datasets.
+
+PMP variability_modes, mjo, and monsoon_sperber:
+```
+"PMP/variability_modes": {
+    "case_id": "cmec_tutorial",
+    "variability_mode": "NAM",
+    "seasons": [
+        "DJF"
+    ],
+    "ConvEOF": true,
+    "CBF": true,
+    "modnames": [
+        "ACCESS1-0"
+    ],
+    "modpath": "CMIP5_demo_data/psl_Amon_%(model)_historical_r1i1p1_195001-200012.nc",
+    "varModel": "psl",
+    "ModUnitsAdjust": "(True, 'divide', 100.0)",
+    "msyear": 1950,
+    "meyear": 1999,
+    "eofn_mod": 1,
+    "reference_data_name": "NOAA-20CR",
+    "reference_data_path": "obs4MIPs_PCMDI_monthly/NOAA-ESRL-PSD/20CR/mon/psl/gn/v20210727/psl_mon_20CR_PCMDI_gn_195001-200012.nc",
+    "varOBS": "psl",
+    "ObsUnitsAdjust": "(True, 'divide', 100.0)",
+    "osyear": 1950,
+    "oeyear": 1999,
+    "eofn_obs": 1,
+    "nc_out": false,
+    "plot": false,
+    "update_json": true
+},
+"PMP/mjo": {
+    "case_id": "cmec_tutorial",
+    "modnames": [
+        "GISS-E2-H"
+    ],
+    "modpath": "CMIP5_demo_timeseries/historical/atmos/day/pr/pr_day_%(model)_historical_r6i1p1_20000101-20051231.nc",
+    "varModel": "pr",
+    "msyear": 2000,
+    "meyear": 2002,
+    "ModUnitsAdjust": "(True, 'multiply', 86400.0, 'mm d-1')",
+    "units": "mm/d",
+    "reference_data_name": "GPCP-1-3",
+    "reference_data_path": "obs4MIPs_PCMDI_daily/NASA-JPL/GPCP-1-3/day/pr/gn/latest/pr_day_GPCP-1-3_PCMDI_gn_19961002-19980101.nc",
+    "varOBS": "pr",
+    "ObsUnitsAdjust": "(True, 'multiply', 86400.0, 'mm d-1')",
+    "osyear": 1997,
+    "oeyear": 1998,
+    "nc_out": false,
+    "plot": false,
+    "update_json": false
+},
+"PMP/monsoon_sperber": {
+    "mip": "cmip5",
+    "exp": "historical",
+    "modnames": [
+        "GISS-E2-H"
+    ],
+    "modpath": "CMIP5_demo_timeseries/historical/atmos/day/pr/pr_day_GISS-E2-H_historical_r6i1p1_20000101-20051231.nc",
+    "modpath_lf": "CMIP5_demo_data/cmip5.historical.GISS-E2-H.sftlf.nc",
+    "varModel": "pr",
+    "ModUnitsAdjust": "(True, 'multiply', 86400.0)",
+    "units": "mm/d",
+    "msyear": 2000,
+    "meyear": 2005,
+    "reference_data_name": "GPCP-1-3",
+    "reference_data_path": "obs4MIPs_PCMDI_daily/NASA-JPL/GPCP-1-3/day/pr/gn/latest/pr_day_GPCP-1-3_PCMDI_gn_19961002-19981231.nc",
+    "reference_data_lf_path": "misc_demo_data/fx/sftlf.GPCP-IP.1x1.nc",
+    "varOBS": "pr",
+    "ObsUnitsAdjust": "(True, 'multiply', 86400.0)",
+    "osyear": 1997,
+    "oeyear": 1998,
+    "includeOBS": true,
+    "update_json": false,
+    "nc_out": false,
+    "plot": false
+}
+```
+
+MDTF_Diagnostics EOF_500hPa:
+```
+"MDTF_Diagnostics/EOF_500hPa": {
+    "CASENAME": "QBOi.EXP1.AMIP.001",
+    "model": "CESM",
+    "convention": "NCAR",
+    "FIRSTYR": 1977,
+    "LASTYR": 1981
+}
+```
