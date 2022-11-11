@@ -186,9 +186,9 @@ cmec-driver run --obs obs/ model/ output/ PMP/mjo
 Create an output folder before running cmec-driver.
 
 These are the modules and configurations that can be run with the provided sample data:  
-CMECTEST/C1
-CMECTEST/C2
-ILAMB/Sample  
+CMECTEST/C1  
+CMECTEST/C2  
+ILAMB/Sample   
 MDTF_Diagnostics/EOF_500hPa  
 PMP/mjo  
 PMP/monsoon_sperber  
