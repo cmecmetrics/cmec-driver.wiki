@@ -198,7 +198,15 @@ Results will be located in the designated "output" folder.
 
 ### Input data
 
-The sample data documented in the Autodataman section can be used as inputs here.
+The sample data documented in the Autodataman section can be used as inputs here for ILAMB, MDTF Diagnostics, and PMP. Here are the paths relative to the autodataman local repository directory.  
+
+ILAMB obs: ILAMB/cmec_tutorial/ILAMB_sample/DATA  
+ILAMB model: ILAMB/cmec_tutorial/ILAMB_sample/MODELS  
+MDTF obs: MDTF_Diagnostics/cmec_tutorial/MDTF_sample/obs_data  
+MDTF model: MDTF_Diagnostics/cmec_tutorial/MDTF_sample/model  
+PMP obs and model: PMP/cmec_tutorial/PMP_sample/  
+
+The sample data for CMECTEST is located in the sample data directory that was set up in the  module manager.
 
 ### Settings
 
