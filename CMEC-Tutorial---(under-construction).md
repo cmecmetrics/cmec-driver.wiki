@@ -1,3 +1,8 @@
+## Valuable links
+[CMEC website](https://cmec.llnl.gov)  
+[Earth System Metrics and Diagnostics standards](https://github.com/Earth-System-Diagnostics-Standards/EMDS)  
+
+
 ## Setup
 
 ### Create conda environment
