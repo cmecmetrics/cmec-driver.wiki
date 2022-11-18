@@ -1,6 +1,10 @@
-## Valuable links
+## Project links
 [CMEC website](https://cmec.llnl.gov)  
 [Earth System Metrics and Diagnostics standards](https://github.com/Earth-System-Diagnostics-Standards/EMDS)  
+[CMEC Module Manager](https://github.com/cmecmetrics/cmec-module-man)  
+[CMEC Driver](https://github.com/cmecmetrics/cmec-driver)  
+[Autodataman](https://github.com/cmecmetrics/autodataman)  
+[Example CMEC Module](https://github.com/cmecmetrics/example_cmec_module)  
 
 
 ## Setup
@@ -58,14 +62,14 @@ Copy .module_manager_user_settings-example to .module_manager_user_settings.
 cp .module_manager_user_settings-example .module_manager_user_settings
 ```
 
-Edit the following variables in .module_manager_user_settings based on your conda setup and git setup. This file uses JSON formatting. See the [README](https://github.com/cmecmetrics/cmec-module-man#readme) for more information.
+Edit the following variables in .module_manager_user_settings based on your conda setup and git setup. This file uses [JSON formatting](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON). See the [README](https://github.com/cmecmetrics/cmec-module-man#readme) for more information.
 
 | variable | definition |  
 | -------- | ---------- | 
 | git_clone_https | (bool) true to use https, false to use ssh |  
 | conda_env_dir | (string) Path to conda environments directory |  
 | conda_source_file | (string) Path to your conda.sh executable |  
-| sample_data_dir | (string) Save sample data in this directory path. Should have room for at least 2 GB of data |
+| sample_data_dir | (string) Save sample data in this directory path |
 
 For example:
 ```
