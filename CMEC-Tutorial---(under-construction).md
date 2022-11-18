@@ -139,34 +139,38 @@ This tutorial uses just a few of the autodataman features. To learn more about t
 #### Create new repository
 Choose a location for this directory that has 200MB – 1GB of space available. Activate a CMEC conda environment.  
 
-Use the following commands in your CMEC conda environment to create a new autodataman repo with “initrepo”. Optionally, set it as the default repo with “setrepo”.
+Use the following commands in your CMEC conda environment to create a new autodataman repo with “initrepo”. Set it as the default repo with “setrepo”.
 ```
 autodataman initrepo cmec_tutorial_repo
 autodataman setrepo cmec_tutorial_repo  # optional
 ```
+#### Servers and Data sets
+
+Two servers are available. The three datasets in the second table are available on either server. 
+| Servers |
+|---------|
+| https://cmec.llnl.gov/cmec-data/cmec_tutorial_data  | 
+| https://climate.ucdavis.edu/cmec_tutorial   |
+
+| Name | Approximate size |
+|------|------------------|
+| ILAMB | 350 MB |  
+| MDTF_Diagnostics | 120 MB  
+| PMP | 330 MB |  
+
 #### Obtain sample data
-(Optional) Use “setserver” to set the tutorial server as your default data server.  
-```
-autodataman setserver https://cmec.llnl.gov/cmec-data/cmec_tutorial_data
-```
-The “autodataman get” command is used to download a specified sample dataset from a specified server. The next three commands show how to download any of the three sample datasets available on server https://cmec.llnl.gov/cmec-data/cmec_tutorial_data.   
 
-Using default server and repo, if set:  
+The “autodataman get” command is used to download a specified sample dataset from a specified server. The next three commands show how to download any of the three sample datasets.
+
+The autodataman get commands use the following format:  
 ```
-autodataman get PMP
-autodataman get ILAMB
-autodataman get MDTF_Diagnostics
+autodataman get -s your_server data_set_name
 ```
 
-Same command, but explicitly providing server (-s) and local repo (-l) for the PMP:   
+Example using the cmec.llnl.gov server to download the PMP:   
 ```
-autodataman get -s https://cmec.llnl.gov/cmec-data/cmec_tutorial_data -l cmec_tutorial_repo PMP
+autodataman get -s https://cmec.llnl.gov/cmec-data/cmec_tutorial_data PMP
 ```
-
-Approximate sizes of sample datasets:  
-ILAMB: 350 MB  
-MDTF: 120 MB  
-PMP: 330 MB  
 
 Verify the datasets available in the repo using autodataman "list": 
 ```
