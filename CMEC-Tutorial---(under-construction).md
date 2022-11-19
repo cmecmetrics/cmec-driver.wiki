@@ -213,8 +213,7 @@ MDTF_Diagnostics/EOF_500hPa
 PMP/mjo  
 PMP/monsoon_sperber  
 PMP/variability_modes   
-
-Results will be located in the designated "output" folder.  
+ 
 
 ### Input data
 
@@ -351,5 +350,7 @@ For example:
 ```
 cmec-driver run --obs obs model output PMP/mjo
 ```
+
+Results will be located in the designated "output" folder. 
 
 The obs input uses a flag, and the other three inputs (model dir, output dir, and module) are positional arguments. For more information, see the cmec-driver [README](https://github.com/cmecmetrics/cmec-driver#usage).  
