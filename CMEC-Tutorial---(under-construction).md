@@ -86,17 +86,20 @@ Save .module_manager_user_settings when finished editing.
 ### Installing modules with the Module Manager
 
 #### Before you get started
-Only install the modules you wish to run. Some modules require substantial storage space or long installation times (for example, some users find that installing the MDTF_Diagnostics conda environments can take 10-30 minutes).   
 
-**PMP**: It is recommended that you respond "n" to the prompt "Download PMP sample data?" during the workshop due to time limitations. If you wish to obtain that dataset at a later time, run the following code in the module manager repository (replace <sample data dir> with your sample data directory): 
+Only install the modules you wish to run. See the notes below for specific notes on each module.   
+
+**CMECTEST**: The example module creates a small fake data set on install. This data set is written to whatever directory was named as your "sample_data_dir" in the module manager settings. This is different from the other sample data sets in this tutorial.    
+
+**PMP**: It is recommended that you respond "n" to the prompt "Download PMP sample data?" during the workshop due to time limitations. To obtain that data set at a later time, run the following code in the module manager repository (replace sample_data_dir with your sample data directory): 
 ```
 conda activate _CMEC_pcmdi_metrics
-python modules/PMP/download_sample_data.py <sample data dir>
+python modules/PMP/download_sample_data.py sample_data_dir/PMP
 conda deactivate
 ```
 **ILAMB:** ILAMB includes a command to download the complete observational dataset. This command is called “ilamb-fetch” and is documented at https://www.ilamb.org/doc/ilamb_fetch.html. Activate the “ilamb” conda environment created by the module manager before running ilamb-fetch on the command line.   
 
-**MDTF Diagnostics:** Links to the complete MDTF sample model data sets and observational data sets can be found in the MDTF-Diagnostics [README](https://github.com/NOAA-GFDL/MDTF-diagnostics#readme) on GitHub.  
+**MDTF Diagnostics:** Some users find that installing the MDTF_Diagnostics conda environments can take 10-30 minutes. Links to the latest, complete MDTF sample model data sets and observational data sets (needed to run all the PODs) can be found in the MDTF-Diagnostics [README](https://github.com/NOAA-GFDL/MDTF-diagnostics#readme) on GitHub.  
 
 
 #### Instructions
@@ -188,19 +191,19 @@ MDTF Diagnostics: https://cmec.llnl.gov/cmec-data/cmec_tutorial_data/MDTF_Diagno
 ILAMB: https://cmec.llnl.gov/cmec-data/cmec_tutorial_data/MDTF_Diagnostics/cmec_2022/minimal_ILAMB_data.tgz  
 PMP: https://cmec.llnl.gov/cmec-data/cmec_tutorial_data/MDTF_Diagnostics/cmec_2022/PMP.tar.gz  
 
-## Running Modules with CMEC driver
+## Running Modules with CMEC driver 
 
-### Basic usage
+This section is divided into Module options, Input data, Output, Settings, and Basic usage. Review each section before running cmec-driver.  
 
-The cmec-driver run command uses the following format:
-```
-cmec-driver run --obs <obs dir> <model dir> <output dir> module/configuration
-```
-For example:
-```
-cmec-driver run --obs obs/ model/ output/ PMP/mjo
-```
-Create an output folder before running cmec-driver.
+These are the steps you will take to run cmec-driver.   
+
+1. Choose module and configuration to run
+2. Determine input model and obs paths
+3. Create output folder as needed
+4. Edit settings for module and configuration (not needed for ILAMB)
+5. Run cmec-driver on command line 
+
+### Module options
 
 These are the modules and configurations that can be run with the provided sample data:  
 CMECTEST/C1  
@@ -215,15 +218,35 @@ Results will be located in the designated "output" folder.
 
 ### Input data
 
-The sample data documented in the Autodataman section can be used as inputs here for ILAMB, MDTF Diagnostics, and PMP. Here are the paths relative to the autodataman local repository directory.  
+The sample data documented in the Autodataman section can be used as inputs here for ILAMB, MDTF Diagnostics, and PMP, following the tables below. 
 
-ILAMB obs: ILAMB/cmec_tutorial/ILAMB_sample/DATA  
-ILAMB model: ILAMB/cmec_tutorial/ILAMB_sample/MODELS  
-MDTF obs: MDTF_Diagnostics/cmec_tutorial/MDTF_sample/obs_data  
-MDTF model: MDTF_Diagnostics/cmec_tutorial/MDTF_sample/model  
-PMP obs and model: PMP/cmec_tutorial/PMP_sample/  
+Replace <local_repo> with the path to your autodataman local repo.  
+
+ILAMB
+| Input | Path |
+|-------|------|
+| obs | <local_repo>/ILAMB/cmec_tutorial/ILAMB_sample/DATA | 
+| model | <local_repo>/ILAMB/cmec_tutorial/ILAMB_sample/MODELS | 
+
+MDTF Diagnostics
+| Input | Path |
+|-------|------|
+| obs | <local_repo>/MDTF_Diagnostics/cmec_tutorial/MDTF_sample/obs_data |  
+| model | <local_repo>/MDTF_Diagnostics/cmec_tutorial/MDTF_sample/model |  
+
+PMP
+| Input | Path |
+|-------|------|
+| obs | <local_repo>/PMP/cmec_tutorial/PMP_sample/ |  
+| model | <local_repo>/PMP/cmec_tutorial/PMP_sample/ |
+
+The PMP obs and model inputs are identical for these configurations.
 
 The sample data for CMECTEST is located in the sample data directory that was set up in the  module manager.
+
+### Output
+
+Create an output folder before running cmec-driver. The results in this folder will get overwritten if it is used multiple times for the same module and configuration.
 
 ### Settings
 
@@ -317,3 +340,16 @@ MDTF_Diagnostics EOF_500hPa:
     "LASTYR": 1981
 }
 ```
+
+### Basic usage
+
+The cmec-driver run command uses the following format:
+```
+cmec-driver run --obs obs_dir model_dir output_dir module/configuration
+```
+For example:
+```
+cmec-driver run --obs obs model output PMP/mjo
+```
+
+The obs input uses a flag, and the other three inputs (model dir, output dir, and module) are positional arguments. For more information, see the cmec-driver [README](https://github.com/cmecmetrics/cmec-driver#usage).  
