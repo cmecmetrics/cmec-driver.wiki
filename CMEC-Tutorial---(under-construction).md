@@ -136,17 +136,9 @@ Autodataman was installed into the “cmec” conda environment in the “Create
 
 This tutorial uses just a few of the autodataman features. To learn more about the autodataman capabilities, see the [README](https://github.com/cmecmetrics/autodataman#command-line) on GitHub.    
 
-#### Create new repository
-Choose a location for this directory that has 200MB – 1GB of space available. Activate a CMEC conda environment.  
-
-Use the following commands in your CMEC conda environment to create a new autodataman repo with “initrepo”. Set it as the default repo with “setrepo”.
-```
-autodataman initrepo cmec_tutorial_repo
-autodataman setrepo cmec_tutorial_repo  # optional
-```
 #### Servers and Data sets
 
-Two servers are available. The three datasets in the second table are available on either server. 
+Two servers are available. The three datasets in the second table are available on either server. Pick one server and one data set to download in the following sections.
 | Servers |
 |---------|
 | https://cmec.llnl.gov/cmec-data/cmec_tutorial_data  | 
@@ -158,11 +150,23 @@ Two servers are available. The three datasets in the second table are available 
 | MDTF_Diagnostics | 120 MB  
 | PMP | 330 MB |  
 
+#### Create new repository
+
+Choose a location for this repository that space available for your desired data set(s).  
+
+With an activate CMEC conda environment, use the following commands to create a new autodataman repo and set it as the default repo. You can choose any name for your repo; here, it is called "cmec_tutorial_repo".  
+```
+autodataman initrepo cmec_tutorial_repo
+autodataman setrepo cmec_tutorial_repo
+```
+
+This local repo only needs to be created once, and it can store multiple data sets.
+
 #### Obtain sample data
 
-The “autodataman get” command is used to download a specified sample dataset from a specified server. The next three commands show how to download any of the three sample datasets.
+The “autodataman get” command is used to download a specified sample dataset from a specified server.  
 
-The autodataman get commands use the following format:  
+The autodataman get command uses the following format:  
 ```
 autodataman get -s your_server data_set_name
 ```
@@ -174,7 +178,7 @@ autodataman get -s https://cmec.llnl.gov/cmec-data/cmec_tutorial_data PMP
 
 Verify the datasets available in the repo using autodataman "list": 
 ```
-autodataman list -l cmec_tutorial_data
+autodataman list
 ```
 
 ### Alternative
