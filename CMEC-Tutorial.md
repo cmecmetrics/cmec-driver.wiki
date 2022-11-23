@@ -7,7 +7,7 @@
 [Example CMEC Module](https://github.com/cmecmetrics/example_cmec_module)  
 
 
-## Setup
+## Setup with conda
 
 CMEC uses conda to manage software environments. There are multiple ways to install conda, and it may already be installed on your system. Some computing clusters have a central conda installation - consult the documentation for your platform.  
 
