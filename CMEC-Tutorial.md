@@ -9,14 +9,20 @@
 
 ## Setup
 
+CMEC uses conda to manage software environments. There are multiple ways to install conda, and it may already be installed on your system. Some computing clusters have a central conda installation - consult the documentation for your platform.  
+
+Don't have conda? You can follow this [guide from conda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html#) to install Miniconda or Anaconda. 
+
 ### Create conda environment
+
+Activate your base conda environment.
 
 Run the following command to create a new CMEC conda environment:
 ```
 conda create -n cmec -c conda-forge cmec_driver autodataman python=3.10
 ```
 
-Activate this conda environment using:
+Activate this new conda environment using:
 ```
 conda activate cmec
 ```
@@ -24,12 +30,9 @@ conda activate cmec
 Your CMEC conda environment can use any valid conda environment name. "cmec" will be used as the environment name in this tutorial.  
 The Python version installed must be greater than 3.6. 
 
-### Collect conda manager information
-CMEC uses conda to manage software environments. There are multiple ways to install conda, and it may already be installed on your system. Some computing clusters have a central conda installation - consult the documentation for your platform.  
+### Collect your local conda information
 
-Don't have conda? You can follow this [guide from conda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html#) to install Miniconda or Anaconda. 
-
-Have conda now? Locate the following two pieces of information:
+The module manager (next section) requires two pieces of information about your local conda installation. Locate the following:  
 
 1. Conda environment directory: The path to the directory where conda environments are saved. 
 - Run `conda info` command and look at the result for "envs directories".  
@@ -37,7 +40,7 @@ Have conda now? Locate the following two pieces of information:
 - In Miniconda3, for example, this is usually ~/miniconda3/envs.  
 - Consult documentation for the platform you are working on when using HPC systems.
 
-2. Conda executable path: The path to your conda.sh executable.  
+2. Conda executable path: The path to an executable bash script that can be used to activate conda via "source". It may be named conda.sh.  
 - Try `ls $(conda info --base)/etc/profile.d/conda.sh`. If it lists a valid file, that is probably the one you want.   
 - In Miniconda3, for example, this is usually ~/miniconda3/etc/profile.d/conda.sh.  
 - Consult documentation for the platform you are working on when using HPC systems.  
