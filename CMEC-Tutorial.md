@@ -182,6 +182,8 @@ Example using the cmec.llnl.gov server to download the PMP:
 autodataman get -s https://cmec.llnl.gov/cmec-data/cmec_tutorial_data PMP
 ```
 
+Warning: If you kill the "get" command after the download has started, the autodataman repo will be corrupted. You will need to use a fresh repository to download the same data set a second time. There is an open issue on GitHub for this bug. 
+
 Verify the datasets available in the repo using autodataman "list": 
 ```
 autodataman list
