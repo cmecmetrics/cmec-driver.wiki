@@ -1,6 +1,6 @@
-Modules need to be compliant with the CMEC MDTF standards.
+Modules need to be compliant with the Earth System Metrics and Diagnostics (EMDS) [standards](https://github.com/Earth-System-Diagnostics-Standards/EMDS).
 
-Along with these standards, there are some requirements that are specific to `cmec-driver`. More information about those requirements is provided below.
+Along with these standards, there are some requirements that are specific to compliance with CMEC. More information about those requirements is provided below.
 
 ## Naming the module
 The module name can contain alphanumeric characters and the underscore. It should not contain a slash as this character is used to specify a specific module configuration when running `cmec-driver`. `cmec-driver` will throw an error if the module name contains any other characters.
@@ -20,9 +20,11 @@ The values of the environment variables are printed to the command line by cmec-
 
 If the module has other environment requirements (for example, installed python packages), `cmec-driver` does not mandate how to meet these requirements. Users can be asked to install and activate environments ahead of running a metrics package, or a module can activate an environment at runtime (recommended). 
 
-Conda environments can be activated in the module driver script by using these lines:  
-`source $CONDA_SOURCE`  
-`conda activate $CONDA_ENV_ROOT/env_name_here`
+Conda environments can be activated in the module driver script by using the following lines. Replace 'env_name_here' with the name of your environment. It is recommended that your conda environment name follows the format _CMEC_module_name.    
+```
+source $CONDA_SOURCE 
+conda activate $CONDA_ENV_ROOT/env_name_here
+```
 
 ### User settings
 Users should not need to edit any files in the module source code to run the module. If there are settings that the user can modify at runtime, these should be read from $CMEC_CONFIG_DIR/cmec.json. In this file, the module settings are contained in a JSON object. The object key is either the “module short name” (e.g. “Drought_Metrics”) or “module short name/configuration name” (e.g. “PMP/mjo” or “PMP/mean_climate”). The Drought Metrics package shows [one way](https://github.com/cmecmetrics/Drought_Metrics/blob/main/drought_metrics.py#L49) of loading the user settings in a Python script.
