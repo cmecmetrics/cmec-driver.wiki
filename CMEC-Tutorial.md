@@ -102,7 +102,7 @@ conda deactivate
 ```
 **ILAMB:** ILAMB includes a command to download the complete observational dataset. This command is called “ilamb-fetch” and is documented at https://www.ilamb.org/doc/ilamb_fetch.html. Activate the “ilamb” conda environment created by the module manager before running ilamb-fetch on the command line.   
 
-**MDTF Diagnostics:** Some users find that installing the MDTF_Diagnostics conda environments can take 10-30 minutes. Links to the latest, complete MDTF sample model data sets and observational data sets (needed to run all the PODs) can be found in the MDTF-Diagnostics [README](https://github.com/NOAA-GFDL/MDTF-diagnostics#readme) on GitHub.  
+**MDTF Diagnostics:** Some users find that installing the MDTF_Diagnostics conda environments can take 10-30 minutes. Links to the latest, complete MDTF sample model data sets and observational data sets (needed to run all the PODs) can be found in the MDTF-Diagnostics [README](https://github.com/NOAA-GFDL/MDTF-diagnostics#readme) on GitHub. As of November 2022 the MDTF Diagnostics team is planning an update to the official data, so keep an eye out.   
 
 
 #### Instructions
