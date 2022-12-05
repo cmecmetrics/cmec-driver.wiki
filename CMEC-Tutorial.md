@@ -176,6 +176,10 @@ The autodataman get command uses the following format:
 ```
 autodataman get -s your_server data_set_name
 ```
+To set a default server use:  
+```
+autodataman setserver your_server
+```
 
 Example using the cmec.llnl.gov server to download the PMP:   
 ```
