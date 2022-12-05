@@ -36,7 +36,7 @@ The module manager (next section) requires two pieces of information about your 
 
 1. Conda environment directory: The path to the directory where conda environments are saved. 
 - Run `conda info` command and look at the result for "envs directories".  
-- Can also try `ls $(conda info --base)/envs` to list this directory.  
+- Can also try `echo $(conda info --base)/envs` to list this directory.  
 - In Miniconda3, for example, this is usually ~/miniconda3/envs.  
 - Consult documentation for the platform you are working on when using HPC systems.
 
