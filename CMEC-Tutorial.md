@@ -140,7 +140,15 @@ Module CMECTEST successfully registered
 
 Autodataman was installed into the “cmec” conda environment in the “Create Conda Environment” section. Autodataman can be found on GitHub at https://github.com/cmecmetrics/autodataman. 
 
-This tutorial uses just a few of the autodataman features. To learn more about the autodataman capabilities, see the [README](https://github.com/cmecmetrics/autodataman#command-line) on GitHub.    
+This tutorial uses just a few of the autodataman features. To learn more about the autodataman capabilities, see the [README](https://github.com/cmecmetrics/autodataman#command-line) on GitHub. 
+
+#### Autodataman Update (NEW 12/9/22)
+
+Please update to autodataman version 0.5 in your cmec conda environment. This contains several important fixes! The previous version may not correctly unpack tar files in your repository.
+```
+conda activate cmec
+conda update autodataman
+```   
 
 #### Servers and Data sets
 
