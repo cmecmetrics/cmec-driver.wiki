@@ -5,6 +5,7 @@
 [CMEC Driver](https://github.com/cmecmetrics/cmec-driver)  
 [Autodataman](https://github.com/cmecmetrics/autodataman)  
 [Example CMEC Module](https://github.com/cmecmetrics/example_cmec_module)  
+[CMEC Short Course Slides](https://cmec.llnl.gov/cmec-data/CMEC_workshop_slides_AMS.pdf)  
 
 
 ## Setup with conda
