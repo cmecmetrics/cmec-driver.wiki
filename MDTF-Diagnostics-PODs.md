@@ -1,4 +1,4 @@
-CMEC driver can run PODs from the MDTF Diagnostics framework. The [CMEC module manager](https://github.com/cmecmetrics/cmec-module-man) must be used to install and set up the MDTF Diagnostics package for use with cmec-driver.
+CMEC driver can run PODs from the MDTF Diagnostics framework. The [CMEC module manager](https://github.com/cmecmetrics/cmec-module-man) must be used to install and set up the MDTF Diagnostics package for use with cmec-driver. CMEC does not currently support the multi-run capability of MDTF Diagnostics.
 
 ## POD Installation
 The [CMEC Module Manager](https://github.com/cmecmetrics/cmec-module-man) has a script to install and register MDTF Diagnostics.
