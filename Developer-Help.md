@@ -46,3 +46,8 @@ As described in the standards documentation, a descriptive json must be included
 
 ### Html page
 Developers are invited to include an html page in the module results bundle that helps users navigate the output metrics and figures. This is not required.
+
+## How does CMEC driver work?
+CMEC driver is a command line tool that runs earth system metrics modules. At runtime it sets up the output directory for each module, writes a custom bash script for the module, and runs the custom script in a subprocess. In the custom script (called cmec_run.bash), cmec-driver exports environment variables, activates any conda environments needed, and runs the driver script that comes with the module.  
+
+CMEC driver has built-in support for running MDTF Diagnostics PODs without the MDTF Diagnostics preprocessor. MDTF Diagnostics must be installed using the CMEC module manager to access this support. CMEC does not currently support the multi-run capability of MDTF Diagnostics.
